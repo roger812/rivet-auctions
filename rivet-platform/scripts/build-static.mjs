@@ -74,7 +74,7 @@ const common=(title,body)=>[
  '<div class="preview-ribbon">RIVET AUCTIONS · SELLER CONSULTATIONS AVAILABLE</div>',
  '<header class="masthead"><div class="wrap nav-row"><a class="brand" href="/"><span class="brand-emblem">R</span><span class="brand-name">RIVET<small>AUCTIONS</small></span></a><a class="nav-cta" href="/">Return to homepage</a></div></header>',
  '<main class="wrap section" style="max-width:760px;min-height:60vh"><h1 style="font:400 50px Georgia,serif;line-height:1.1;margin:0 0 34px">',title,'</h1>',
- body,'</main><footer><div class="wrap footer-bottom">',notice,'</div></footer></body></html>'
+ body,'</main><footer><div class="wrap"><p class="footer-partnership">Rivet Auctions works in partnership with Rivet Real Estate.</p></div><div class="wrap footer-credentials" aria-label="Professional licenses"><p class="footer-licensee">Roger Hayer</p><p>Texas Broker License #: 0586306<br>Texas Auctioneer License #: 18542</p></div><div class="wrap footer-bottom">',notice,'</div></footer></body></html>'
 ].join('');
 const priv=common('Privacy & Contact',[
  '<p>Rivet Auctions accepts consultation inquiries through a secure server endpoint. If you submit the form, the information you provide is used to review and respond to the inquiry. The site does not request payment or auction registration.</p>',
