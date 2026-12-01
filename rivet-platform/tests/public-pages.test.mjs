@@ -29,12 +29,13 @@ test('public preview returns seller-first page and does not imply an existing br
   assert.match(response.headers.get('Content-Security-Policy'),/frame-ancestors 'none'/);
   assert.match(response.headers.get('X-Robots-Tag'),/noindex/);
   const html=await response.text();
-  assert.match(html,/Your home deserves/);
+  assert.match(html,/Your highest offer <em>shouldn’t be a secret\.<\/em>/);
+  assert.match(html,/MLS REAL ESTATE AUCTIONS/);
   assert.match(html,/Rivet Auctions first/);
   assert.match(html,/same table/);
   assert.match(html,/separately sign the Rivet Real Estate listing agreement/);
   assert.match(html,/Founder-owned auction business/);
-  assert.match(html,/A different selling process shouldn't mean less personal attention/);
+  assert.match(html,/highest current written offer from our team/);
   assert.doesNotMatch(html,/SIDE, INC\.|Fine Art Consignment|You are guaranteed|highest possible price/);
   assert.doesNotMatch(html,/<form id="rivet-seller-inquiry"/);
   assert.match(html,/No information is collected by this page/);

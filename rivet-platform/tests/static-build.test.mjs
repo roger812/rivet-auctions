@@ -10,7 +10,7 @@ test('static production candidate renders real intake UI with an explicit receip
   execFileSync(process.execPath,['scripts/build-static.mjs'],{cwd:root,timeout:12000,stdio:'pipe'});
   const home=readFileSync(join(root,'dist/index.html'),'utf8');
   const client=readFileSync(join(root,'dist/assets/rivet-seller.js'),'utf8');
-  assert.match(home,/Your home deserves/);
+  assert.match(home,/Your highest offer <em>shouldn’t be a secret\.<\/em>/);
   assert.match(home,/id="rivet-seller-inquiry"/);
   assert.match(home,/consentToReply/);
   assert.match(home,/mailto:info@rivetauctions\.com/);
